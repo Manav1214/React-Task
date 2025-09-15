@@ -1,0 +1,138 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 30px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.custom-container {
+  width: 600px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 30px 35px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+  animation: slideUp 0.5s ease-in-out;
+}
+
+h2 {
+  font-weight: 700;
+  color: #2d3436;
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.list-group-item {
+  border-radius: 12px !important;
+  margin-bottom: 15px;
+  padding: 15px 20px;
+  background: #fdfdfd;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.list-group-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  background: #fefefe;
+}
+
+.list-group-item span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2d3436;
+  transition: color 0.3s ease;
+}
+
+.list-group-item span.completed,
+.completed {
+  text-decoration: line-through;
+  color: #999;
+  font-style: italic;
+}
+
+button {
+  border-radius: 8px !important;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  margin-left: 5px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.92;
+  background-color: #1565c0;
+}
+
+input[type="text"],
+.form-control {
+  border-radius: 8px;
+  font-size: 15px;
+  padding: 10px 14px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  border: 1px solid #ced4da;
+  width: 100%;
+}
+
+input[type="text"]:focus,
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(100, 149, 237, 0.25);
+  border-color: cornflowerblue;
+  outline: none;
+}
+
+.nav-tabs .nav-link {
+  font-weight: 600;
+  border-radius: 8px 8px 0 0 !important;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-tabs .nav-link.active {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  border-color: transparent;
+  border-bottom: 3px solid #1976d2;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #f1f9ff;
+  color: #1565c0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
